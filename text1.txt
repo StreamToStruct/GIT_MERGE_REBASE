@@ -1,1 +1,2 @@
-This is the main project.
+This is the main project.Developer 1: Added a new feature for customer registration.[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[2[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cstomer registration.
+[D[D[D[D[D[D[D[ADeveloper 2: added a new feature called customer login
